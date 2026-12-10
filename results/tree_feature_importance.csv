@@ -1,0 +1,10 @@
+Feature,Decision Tree,Random Forest
+net_migration_rate,0.14464181446944285,0.22128091228259775
+rate_change,0.8553581855305571,0.43006877113857334
+population_total_jan1,0.0,0.05316622203271091
+young_population_share,0.0,0.035471246511645856
+tenant_occupied_share,0.0,0.03298986710193325
+multi_dwelling_share,0.0,0.05524333566684524
+disposable_income_relative_to_denmark,0.0,0.06114740492732019
+employment_rate_20_24,0.0,0.033834827559103796
+employment_rate_25_29,0.0,0.0767974127792698
